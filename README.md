@@ -5,5 +5,5 @@ WormGPT is an advanced AI tool designed for various applications, leveraging cut
 
 ## More Information
 
-For more details and updates, please visit our Telegram bot: [Cybaron_bot](https://t.me/Cybaron_bot)
+For more details and get WormGPT, please visit our Telegram bot: [Cybaron_bot](https://t.me/Cybaron_bot)
 
