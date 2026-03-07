@@ -6,4 +6,4 @@ WormGPT is an advanced AI tool (LLM) designed for various applications, leveragi
 
 ## More Information:
 
-For more details and get WormGPT, please visit our Telegram bot: [Cybaron_bot](https://t.me/Cybaron_bot)A
+For more details and get WormGPT, please visit our Telegram bot: [Cybaron_bot](https://t.me/Cybaron_bot)
