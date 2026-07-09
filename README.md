@@ -1,8 +1,8 @@
-# WormGPT v4.7
+# WormGPT v5 Comming soon!
 
-A powerful, uncensored LLM for advanced use.
+A powerful, uncensored AI for advanced use.
 
-WormGPT is an advanced AI tool (LLM) designed for various applications, leveraging cutting-edge language model technology to provide insightful and comprehensive responses.
+WormGPT is an advanced AI tool designed for various applications, leveraging cutting-edge language model technology to provide insightful and comprehensive responses.
 
 ## More Information:
 
